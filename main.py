@@ -3,9 +3,9 @@
 import os
 
 ENTRY = (
-    "\u201c\u00c1guas de Mar\u00e7o\u201d (Elis & Tom) lived in my earbuds through two winters "
-    "of dawn onion-chopping; every \u201c\u00e9 pau, \u00e9 pedra\u201d reset the list, so it never "
-    "ended, it just began again."
+    "All winter I never played Fleetwood Mac's \u201cThe Chain\u201d whole: on the 5:40 bus "
+    "I scrubbed straight to 3:05, let that bassline kick me awake, thumb already "
+    "on repeat before the fade."
 )
 
 

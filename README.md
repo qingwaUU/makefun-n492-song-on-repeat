@@ -8,4 +8,4 @@ Entry for the make.fun bounty: https://make.fun/bounty/u-mellow-orca-60-1687-the
 
 Run `python3 main.py`; it writes one line (1-200 characters, UTF-8) to `/output/entry.txt`.
 
-The angle: a less-obvious song whose own list structure resets mid-track, so the replay loop is built into the music, paired with a concrete dawn-kitchen scene instead of generic late-night nostalgia.
+The angle (att2): a reversal loop — never playing "The Chain" whole, scrubbing straight to the 3:05 bassline on the 5:40 bus all winter, thumb on repeat before the fade. Exact times and a bassline every listener can hear, instead of att1's obscure-song nostalgia.
