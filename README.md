@@ -8,4 +8,4 @@ Entry for the make.fun bounty: https://make.fun/bounty/u-mellow-orca-60-1687-the
 
 Run `python3 main.py`; it writes one line (1-200 characters, UTF-8) to `/output/entry.txt`.
 
-The angle (att2): a reversal loop — never playing "The Chain" whole, scrubbing straight to the 3:05 bassline on the 5:40 bus all winter, thumb on repeat before the fade. Exact times and a bassline every listener can hear, instead of att1's obscure-song nostalgia.
+The angle (att3): looping for someone else — one earbud in, one ear on a feverish daughter's breathing, Bill Evans's "Peace Piece" 19 times; the opening chords now reflexively send a hand to a cool forehead. A memory-anchor mechanism, unlike att1's dawn ritual and att2's bus timestamp.
